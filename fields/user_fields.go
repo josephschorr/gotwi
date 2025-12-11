@@ -18,6 +18,7 @@ const (
 	UserFieldVerified          UserField = "verified"
 	UserFieldWithheld          UserField = "withheld"
 	UserFieldMostRecentTweetID UserField = "most_recent_tweet_id"
+	UserFieldSubscriptionType  UserField = "subscription_type"
 )
 
 func (f UserField) String() string {

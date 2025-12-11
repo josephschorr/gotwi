@@ -18,6 +18,7 @@ type User struct {
 	Verified          *bool              `json:"verified,omitempty"`
 	Withheld          *UserWithheld      `json:"withheld,omitempty"`
 	MostRecentTweetID *string            `json:"most_recent_tweet_id,omitempty"`
+	SubscriptionType  *string            `json:"subscription_type,omitempty"`
 }
 
 type UserEntities struct {
